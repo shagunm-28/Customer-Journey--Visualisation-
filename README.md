@@ -1,0 +1,2 @@
+This viusalisation was created to show the acquisition channels for a particular demographic - the Young Adults. 
+As a part of the project, I had access to the data from a coffee shop in NYC, and created the following visualisation assumming that Google Merch Store wanted to create a Retail collaboration with the coffee shop. Keeping all the factors in mind - I creaed this visualisation to put together the recommendations in the most appealing way, without compromising the details. 
